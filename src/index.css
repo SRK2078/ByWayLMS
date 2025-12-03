@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #ffffff;
+    --foreground: #020817;
+    --primary: #0f172a;
+    --primary-foreground: #f8fafc;
+    --secondary: #f1f5f9;
+    --secondary-foreground: #0f172a;
+    --destructive: #ef4444;
+    --destructive-foreground: #fef2f2;
+  }
+
+  .dark {
+    --background: #020817;
+    --foreground: #f8fafc;
+    --primary: #f8fafc;
+    --primary-foreground: #0f172a;
+    --secondary: #1e293b;
+    --secondary-foreground: #f8fafc;
+    --destructive: #b91c1c;
+    --destructive-foreground: #fef2f2;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  .honeypot-field {
+    display: none;
+  }
+}
